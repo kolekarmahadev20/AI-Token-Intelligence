@@ -22,7 +22,7 @@ encoder = tiktoken.get_encoding("cl100k_base")
 embedder = SentenceTransformer("all-MiniLM-L6-v2")
 
 
-def predict_tokens(prompt, model_name, language="English", turns=1):
+def predict_tokens(prompt, model_name, language="English"):
     known_model = model_name in top_models
     if language not in top_languages:
         language = "Other"
@@ -32,7 +32,7 @@ def predict_tokens(prompt, model_name, language="English", turns=1):
     row = {
         "input_tokens": len(encoder.encode(prompt, disallowed_special=())),
         "prompt_chars": len(prompt),
-        "turns": turns,
+        
         "language_" + language: 1,
         "model_" + model_name: 1
     }
