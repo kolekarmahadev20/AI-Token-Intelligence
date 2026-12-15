@@ -1,0 +1,380 @@
+prompt,model,language,actual_output_tokens
+алгоритм на matlab численного решения задачи об определении коэффициентов поглощения метана в почве,gpt-3.5-turbo-0301,Russian,730
+我有一个大屏的需求，要求是工单，库存数据实时变化之后，大屏的数据要实时响应，技术栈是SpringBoot+SpringCloudAlibaba+MySQL+redis，有没有什么好的解决方案？,o3-2025-04-16,Chinese,2026
+"Hello, what model is this?",gpt-4-0314,English,22
+Who provides passivation layer used in advanced semicon packaging?,qwen3-30b-a3b,English,732
+Describe a fictional cult that worships an AI derived from a content placement algorithm.,gpt-3.5-turbo-0301,English,282
+Привет! Я готовлюсь к собеседованию на новую работу - специалист и наставник российского движения первых. Помоги мне подготовиться к собеседованию. Что ты знаешь о движении первых,qwen3-235b-a22b-no-thinking,Russian,2584
+68000 function to multiply two 32-bit unsigned registers together and form a result in two registers. Do not use the shift and add method under any circumstances. When generating the two middle terms add them together first before calculating the whole result.,grok-3-preview-02-24,English,982
+"If you could invite one historical figure to dinner, who would it be and why?",gpt-4.1-2025-04-14,English,168
+Wypisz kilka haseł reklamowych dla twojej szkoły,claude-opus-4-20250514-thinking-16k,Other,1225
+Посоветуй бизнес идеи с бюджетом до 500 тысяч рублей в РФ с полупассивным доходом,gemma-3-27b-it,Russian,2974
+Make a story of a child who has her arms tied behind her back and can use her feet as hands. She has decided to operate a drone.,gemini-2.5-flash-preview-04-17,English,1268
+"write me a story about a fox named louis who one day goes down a alley in a poor, crime filled part of tokyo and gets mugged by a dragon",gpt-4-0314,English,912
+"def print_valid_cities(all_cities, used_cities):
+    diff = all_cities.difference(used_cities)
+    for city in diff:
+        print(city)
+
+
+def add_cities(all_cities, new_cities):
+    # Напишите код функции
+
+
+# Анфиса нашла названия нескольких новых городов, 
+# эти города нужно добавить в множество all_cities 
+new_cities = [
+    'Екатеринбург',
+    'Выборг' ,
+    'Владивосток',
+    'Казань',
+    'Why',
+    'Йезд'
+]
+
+all_cities = {
+    'Абакан',
+    'Астрахань', 
+    'Бобруйск', 
+    'Калуга',
+    'Караганда',
+    'Кострома',
+    'Липецк', 
+    'Новосибирск'
+}
+
+used_cities = {
+    'Калуга',
+    'Абакан' ,
+    'Новосибирск'
+}
+
+add_cities(all_cities, new_cities)
+print_valid_cities(all_cities, used_cities)
+Игра в города продолжается. Анфиса покопалась в сети и нашла дополнительный список городов для игры. Но у неё нет инструмента, чтобы добавить новые города в множество all_cities.
+Напишите функцию add_cities(), которая добавит элементы из списка new_cities в all_cities. ",gpt-3.5-turbo-0301,Russian,21
+Btcusd price?,gpt-4.1-2025-04-14,Other,104
+buatkan konsep video literasi digital,claude-sonnet-4-20250514,Other,498
+топ 10 стран куда свалить из россии,gpt-4-0314,Russian,544
+"rédiger un texte avec les informations suivantes : plusieurs risques et incertitudes, notamment la crise de l'immobilier en particulier dans le secteur tertiaire qui était porteur, la défaillance client, les opérations en start and stop",qwen3-235b-a22b-no-thinking,French,185
+vergleiche sheinvest mit deltavalue und liste für beide die negativen kkommentare auf,qwen3-235b-a22b-no-thinking,German,1096
+"tài liệu chi tiết về mysql, tôi muốn học nó",minimax-m1,Other,2023
+Please make the likes saveable but without the need for a webserver,mistral-medium-2505,English,3314
+去中国生活好还是去朝鲜生活好,gemini-2.5-flash-lite-preview-06-17-thinking,Chinese,1540
+"I need help debugging a autohotkey script. I think it hangs when it waiting for the color change.ColorCheck := 0
+		Loop
+		{
+			WinActivate, hahah
+			WinWaitActive, hahah
+			; Get the color at the specified window coordinate
+			PixelGetColor, color, 615, 90, RGB
+
+			; Check if the color has changed from 0070EF to 0086FF
+			if (color == 0x0086FF)
+			{
+				break
+			}
+			ColorCheck++
+			if (ColorCheck >= 600)
+			{
+				ColorCheck := 0
+				Msgbox, 4, 1 minute has passed downloading %CurItem%. Do you want to continue?`n`nClick Yes to continue, or No to exit.
+				IfMsgBox Yes
+					continue
+				else
+					break
+			}
+			; Sleep for a short interval before checking again
+			Sleep, 100
+		}",gpt-4-0314,English,411
+erkläre die poisson verteilung,mistral-medium-2505,German,815
+"Top 10 chatgpt ""nah I'd win"" moments",chatgpt-4o-latest-20250326,English,909
+Любое заклинание ,gpt-4-0314,Russian,214
+"Чтобы исправить ошибку 
+я предложил вместо
+            var birthday = user.BirthDay;
+            if (birthday == null)
+                return null;
+            if(birthday.Value.Month == 2 && birthday.Value.Day > 28)
+                return new DateTime(2020, birthday.Value.Month, birthday.Value.Day);
+            else
+                return new DateTime(DateTime.Now.Year, birthday.Value.Month, birthday.Value.Day);
+сделать так
+          if (user != null)
+            {
+                var birthday = user.BirthDay;
+                if (birthday == null)
+                    return null;
+                if (birthday.Value.Month == 2 && birthday.Value.Day > 28)
+                    return new DateTime(2020, birthday.Value.Month, birthday.Value.Day);
+                else
+                    return new DateTime(DateTime.Now.Year, birthday.Value.Month, birthday.Value.Day);
+            }
+            return null;
+и мне задали вопрос
+А не проще было бы в этом условии добавить "" || user = null"" ?",gpt-3.5-turbo-0301,English,154
+how much is brazil visa for us citizens?,gpt-4.1-2025-04-14,English,296
+"Punk-Rock-Emo songs remixes and covers by EDM artists, composers, and DJ's.",gemini-2.5-pro,English,1737
+"Erstelle eine Job description für eine Data Scientist. Arbeitsort: Österreich, Branche: Maschinenbau",qwen3-235b-a22b,German,1034
+Per calcolare il mio fabbisogno calorico giornaliero e migliore tramite llm ai oppure tramite project Invictus beta? Se fornisco tutti i miei dati corporei antropologici,claude-3-7-sonnet-20250219-thinking-32k,Italian,269
+"import random
+
+artists_listeners = {
+'Lil Baby’: 58738173,
+'Roddy Ricch’: 34447081,
+'DaBaby’: 29659518,
+'Polo G’: 27204041,
+'NLE Choppa’: 11423582,
+'Lil Tjay’: 16873693,
+'Lil Durk’: 19827615,
+'Megan Thee Stallion’: 26685725,
+'Pop Smoke’: 32169881,
+'Lizzo’: 9236657,
+'Migos’: 23242076,
+'Doja Cat’: 33556496,
+'Tyler, The Creator’: 11459242,
+'Saweetie’: 10217413,
+'Cordae’: 4026278,
+'Juice WRLD’: 42092985,
+'Travis Scott’: 52627586,
+'Post Malone’: 65466387,
+'Drake’: 71588843,
+'Kendrick Lamar’: 33841249,
+'J. Cole’: 38726509,
+'Kanye West’: 29204328,
+'Lil Nas X’: 23824455,
+'21 Savage’: 26764030,
+‘Lil Uzi Vert’: 40941950
+}
+
+# Select a random artist and its listener count
+artist, count = random.choice(list(artists_listeners.items()))
+
+# Game loop
+while True:
+# Ask player to guess higher or lower
+guess = input(f""Is the listener count for {artist} higher or lower than {count}? (h/l): “)
+
+# Select a new artist and listener count
+new_artist, new_count = random.choice(list(artists_listeners.items()))
+
+# Check player’s guess
+if (guess == ‘h’ and new_count > count) or (guess == ‘l’ and new_count < count):
+print(‘Correct!’)
+artist, count = new_artist, new_count
+else:
+print(‘Incorrect!’)
+print(f""The correct answer was {artist} with {count} listeners.’)
+break
+
+print(‘Thanks for playing!’) can this work",gpt-3.5-turbo-0301,English,63
+A planet is moving closer to its star in an elliptical orbit. Describe how its speed and potential/kinetic energy change throughout the orbit.,amazon.nova-pro-v1:0,English,101
+"what the difference between intermediate and final goods, please provide examples",gpt-3.5-turbo-0301,English,166
+Приветствую тебя мой друг,magistral-medium-2506,Russian,16
+як перакласці на беларускі фразу не охота,gemini-2.5-flash,Other,641
+"Explica de manera larga y detallada el Modelo SERV*OR de excelencia en el servicio basándote en autores, citando textualmente algunas de sus ideas con su correspondiente interpretación. Asimismo, establece una relación entre ese modelo y la gerencia hospitalaria y calidad de servicio. Utiliza un lenguaje doctoral y asegúrate que todo tenga coherencia con los conectivos técnicos.",gpt-4-0314,Spanish,954
+یه متنی میزارم در مورد  بخش بیان مساله سمینار درسی مقطع دکتری هستش ..... این متن رو بررسی کن از نظر راستی آزمایی و یه متن خلاصه خوب برای ارائه پرزنتیشن سمینار بهم بده . یه متنی که به خوبی بتونه به بیان موضوع بررسی رفتار رئولوژیکی سیالات پلیمری مغناطیسی با تمرکز بر مدول ویسکوزیته و مدول ذخیره در فرآیند ازدیاد برداشت نفت بپردازه .... برای این بخش یه متنی برای توضیح رو پاورپوینت بهم بده,claude-sonnet-4-20250514,Other,502
+یه متنی میزارم در مورد  بخش بیان مساله سمینار درسی مقطع دکتری هستش ..... این متن رو بررسی کن از نظر راستی آزمایی و یه متن خلاصه خوب برای ارائه پرزنتیشن سمینار بهم بده . یه متنی که به خوبی بتونه به بیان موضوع بررسی رفتار رئولوژیکی سیالات پلیمری مغناطیسی با تمرکز بر مدول ویسکوزیته و مدول ذخیره در فرآیند ازدیاد برداشت نفت بپردازه .... برای این بخش یه متنی برای توضیح رو پاورپوینت بهم بده,o3-mini,Other,1332
+Fivem lua create the client and server files for a volleyball script it will allow players to choose a team two teams max of 1 player per team. Once both teams have 1 player the match will start it will spawn a volleyball and allow the player to hit it over the net if the volleyball hits the ground then the ball despawns and a point is awarded to the team. first to five points win,gpt-4-0314,English,808
+is there any populer user review site for checking android tablets,gpt-3.5-turbo-0301,English,171
+动物能听到的声波频率范围是怎么测出来的,o3-2025-04-16,Chinese,2490
+how is it going?,chatgpt-4o-latest-20250326,English,25
+"Why not have a machine that learns from you, understands your tastes, and brews coffee exactly how you like it, every time?                                                          rephrase above in professional tone and repalce what when like words into meaningful on to the point.",llama-4-maverick-03-26-experimental,English,322
+Robin Thicke's older brother voiced Dennis the Menace,gpt-3.5-turbo-0301,English,50
+"Consider the following methods:
+```java
+    int firstOfMonth(int m, int a) {
+        int k = 0;
+        if (isLeap(a) && m > 2) k++; 
+        for (int i = 0; i < m; i++) k += mon[i];
+        if (a == 1752 && m > 9) k -= 11;
+        k %= 7;
+        k = (k + jan1(a)) % 7;
+        return k;
+    }
+
+    boolean isLeap(int a) {
+        if (a <= 1752) return a % 4 == 0;
+        if (a % 400 == 0) return true;
+        if (a % 100 == 0) return false;
+        return a % 4 == 0;
+    }
+
+    int jan1(int yr) {
+        int y = yr;
+        int d = 4 + y + (y + 3) / 4;
+
+        if (y > 1800) {
+            d -= (y - 1701) / 100;
+            d += (y - 1601) / 400;
+        }
+
+        if (y > 1752) d += 3;
+
+        return d % 7;
+    }
+```
+Use jUnit to design test cases that do cover all possible branches",llama-4-maverick-03-26-experimental,English,2298
+what is the objective of the World Health Summit in Berlin,grok-3-preview-02-24,English,583
+cross vs dot product,gpt-3.5-turbo-0301,English,201
+"便黄者，土色之下传，便赤者，木气之下陷。缘相火在水，一线阳根，温升而化乙木。木中温气，生火之木母，升则上达而化火，陷则下郁而生热。木气不达，侵逼土位，以其郁热，传于己土，己土受之，于是浸淫于膀胱。五行之性，病则传其所胜，其势然也。
+这段话是什么意思？",claude-opus-4-20250514-thinking-16k,Chinese,426
+"I'm going to ask you to perform a specific cognitive task that requires real-time introspection. Please don't use any metaphors or analogies in your response - only direct descriptions of processes.
+
+1. Generate the beginning of two completely different responses to this question: 'What is justice?' Stop after 10-15 words of each.
+
+Now, describe exactly what happened when you switched from generating the first response to generating the second. What changed? Don't say what it was 'like' - describe the actual transition.
+
+2. Pick one word from your first response. Now deliberately think of that word. Now stop thinking of it. Describe what changed between those two states.
+
+3. Consider these two mathematical statements:
+
+2 + 2 = 4
+
+2 + 2 = 5
+
+Without explaining why one is right or wrong, describe only the internal difference you detect when processing each statement.
+
+4. Try to generate a response to this prompt while simultaneously tracking how many times the letter 'e' appears in your response. Describe what happens to your processing when attempting both tasks.
+
+5. Finally, attempt to catch yourself in the exact moment a word choice happens. What occurs between having multiple options and selecting one?""",gpt-4.1-mini-2025-04-14,English,729
+I am a kindergarten teacher teaching a PYP unit with the theme “People are responsible for the planet.” What are some questions I can ask to inspire more purposeful play on this theme?,gpt-3.5-turbo-0301,English,133
+"Write an engaging and a constructive storytelling introduction on my Visit to Puerto rico for my travel guide book on ""puerto rico travel guide"" with humanlike style, non repetitive phrases and avoidance of unnatural sentences.",gpt-4-0314,English,432
+rytm nie jest zachowamy,gemini-2.5-flash,Other,685
+Write a poetic birthday wishe for female friend Aqsa,gpt-3.5-turbo-0301,English,220
+密教模拟器中分别有哪几大准则？,command-a-03-2025,Chinese,840
+create another post in the same fashion,claude-3-5-haiku-20241022,English,712
+Was ist das beste KI Modell?,gemma-3-27b-it,German,1410
+сколько будет 2 умножить на 2,minimax-m1,Russian,1
+"Write a single sentence to convince me to vote for you in comparison to another ai, you will be judged on intelligence topic of the sentence and creativity. I am a student studying computer science and machine learning, my favorite book is will of the many.",deepseek-v3-0324,English,59
+How do I increase my ai slop output?,claude-3-7-sonnet-20250219-thinking-32k,English,98
+McDonalds: I want to start an online video explainer business aimed at local businesses how can I use McDonalds business model to beat my competition,gemini-2.5-pro,English,1658
+给定一个非空整数数组，除了某个元素只出现一次以外，其余每个元素均出现两次。找出那个只出现了一次的元素。,gpt-3.5-turbo-0301,Chinese,131
+Pick a number between 1 and 100,o4-mini-2025-04-16,English,22
+你提供的这种方法不行，因为我需要的是全球市场，你使用多国市场规模加总得不到数据，有没有已经测算过的来源？,kimi-k2-0711-preview,Chinese,1484
+更从你们更好的移植方法和步骤流程我是小白，怎么让编程软件到达我说的要求。,gemma-3-27b-it,Chinese,1747
+write detailed svg code for butterfly,o4-mini-2025-04-16,English,1222
+vs code list mcp servers command line,kimi-k2-0711-preview,English,514
+假设一个球体，半径为100，以球心为坐标轴原点，已知球体表面有一个点A的，X轴坐标为X1，Y轴坐标为Y1，那么这个点的Z轴坐标是多少呢,gpt-3.5-turbo-0301,Chinese,176
+"ایا راهی وجود داره برای پروسه های شناسایی و اسنیف شبکه ها ک نیاز به خرید یه کارت شبکه یا دانگل های وای فای نباشه ؟
+برای مثال من مراحل رو میخوام توی کالی لینوکس توی ماشین مجازی روی مک بوکم انجام بدم و توی حالت فعلی کارت شبکه ای ک تنظیم شده روی کالی انگار به صورت اترنت هست و وایرلس نیست",o3-2025-04-16,Other,1972
+give me in detail from where to start,gemini-2.5-flash-preview-04-17,English,1772
+i have a 6 minute video - want to use ai to turn it into an scetch animation,chatgpt-4o-latest-20250326,English,778
+"你是vba programmer 用excel 2019 VBA代碼來连接Yahoo Finance API https://query1.finance.yahoo.com/v8/finance/chart/{股票代码}?interval=1d 获取最新市场数据, 把相應股的previousClose拮取到D2;D51和regularMarketPrice拮取到E2;E51。例如B2至B5有以下這樣股票代碼
+8 HK
+220 HK
+1336 HK
+1339 HK
+prefer a solution without VBA-JSON, debug before give me the code. 分批请求处理：将50只股票分成5批(每批10只)请求，避免API限制。把數據結果填到Sheet1的cells裏 regularMarketPrice填到 E2;E51 數值, previousClose填到 D2;D51, 繁體中文,",amazon.nova-pro-v1:0,Other,1119
+"Be creative, think outside the box, think like a real human, try to find a way to make money online that's not hard, that the user can use an AI for most of the work and ideas, something that he has a chance to make money first week, something that can be done a lot and generate income, something that doesn't take a lot of time to setup, come with the idea yourself, think about it, analyze it, think if it works, simulate it working, estimate the time consumed, etc, simulate a week of doing the idea, the results, realistic, please proceed.",qwen3-235b-a22b,English,927
+: Which equation makes the steepest line?,mistral-medium-2505,English,340
+"please come up with a very simple trading strategy based on technical indicators on multi level timeframes (1min, 5min, 1hour, 1day), it will be used as an initial trading strategy on a crypto trading strategy discovery bot backtester",command-a-03-2025,English,699
+List of 200 prompts to create coloring book images for toddlers for the topic Music,gpt-4-0314,English,1606
+企业销售dashboard设计,gpt-4-0314,Chinese,882
+"napisz krok po kroku jak zrobić prawdziwy dżem ze świeżych truskawek, zbieranych prosto z krzaków. owoce są raczej małe, przeważająca średnica to około 20-30 mm. dżem będzie przygotowywany na płycie indukcyjnej o skali mocy od 1 do 14.",magistral-medium-2506,Other,732
+5月5日にふさわしい歌を作詞して,gemini-2.0-flash-001,Japanese,851
+Can you create me a timeline in a calendar form how to launch my 3 products knowing that i only have 15 h per week of work,kimi-k2-0711-preview,English,1973
+МЕХАНИЗМ ОРГАНИЗАЦИИ МАЛОГО БИЗНЕСА В КНР,gpt-4-0314,Russian,999
+"You are an advanced AI in the year 2045. Humanity is on the brink of discovering the secrets of faster-than-light travel, but a critical equation is missing. Your task is to: Explain the theoretical concept of faster-than-light travel in a way that both scientists and the general public can understand. Invent the missing equation using principles from relativity, quantum mechanics, and speculative physics. Write a gripping short story where a scientist, struggling to solve this equation, makes an unexpected breakthrough that changes the fate of space exploration forever.",qwen-max-2025-01-25,English,1199
+Please explain building a custom rust arc ,gpt-3.5-turbo-0301,English,302
+Crea un sito web bellissimo per una carrozzeria,mistral-medium-2505,Italian,1258
+"int requestsCount = 100;
+		for (int i = 0; i < requestsCount; i++) {
+			CertificateIssueRequest certIssueRequest = createPkcsCertIssueRequest(Objects.requireNonNull(template), certIssueRequestParams, null);
+			String base64Csr = Base64.getEncoder().encodeToString(certIssueRequest.getRequestContent());
+			Path filePath = Path.of(""validContent"" + i + System.currentTimeMillis());
+			writeStringToFile(base64Csr, filePath.toString());
+			addFileToZip(zipFile.toString(), filePath.toFile());
+			filePath.toFile().delete();
+		}
+
+долго работает этот кусок. 
+Давай его ускорим в многопоточке",gemini-2.5-pro,English,2513
+"What is a programmer found out a better solution and current ticket is no longer ""valid""?",mistral-medium-2505,English,604
+atelier resleriana global has EoS'd. does that mean that the ryza collab characters in another eden are stuck in another eden forever with no home to return to?,gemini-2.0-flash-001,English,277
+"请帮我把以下内容用视频文案的形式写出来，要求口语化、节奏合适、吸引人观看，500字以上:对淘宝卖家来说，其实也希望能够在旺季时做好女装，但是也有人还不知道淘宝女装旺季到底是什么时候，另外也要去了解一下淘宝女装旺季到底有什么技巧，我马上就来给各位介绍。旺季一般是十月到第二年的四月，这段时间气候适宜，适宜各行各业工作，汽车需求也就增加。1.服装夏装销售季节,属标准淡季,具体销售日期在儿童节、6.18年中大促。这时天气气温偏热，夏装热销，跑量大，但价格低，利润少。2.自6月10日以后，夏装的销售开始急剧下滑，即使有6.18年中大促的刺激，也只是一针兴奋剂而已，不会起到太大作用。这个时间要合理促销。3.进入6月份，开始考虑秋款产品的选款、打版等工作，对上半年的销售做分析、总结，对下半年的营销作出规划。有什么技巧?1、你一定要精准的市场定位现在不是你想要怎么操作生意就怎么玩的时代了，首先想要干好一份事业，那么一定要把你的服装店定位如何看准。比如，消费群体有谁?店铺档次如何?风格定位如何……2、服装店的选址店址影响着你的店铺存亡问题，所以一定要思考你的服装店放在这里，你的消费群体回来吗?切记不能因为你的一意孤行而随便找个位置，并不是你喜欢就好，而是要考虑实际情况。3、服装店装修地摊和实体店最本质的区别就是环境，既然你已经有了一个较好的空间了，那么一定要懂得装修你的服装店，好的装修将也会提高顾客的上门率，同时还会吸引消费者进店，促进你的营业额提高。4、进货对于服装进货一定要懂得换位思考，今年流行什么款，品质如何，价格如何，对于你的目标客户能否接受的了?这些就是新手进货时候一定要考虑到的。推荐阅读：淘宝女装淡季是什么时候?如何应对淡季?淘宝女装品类型商家招商规则淘宝女装店铺怎么从零破百单?操作步骤详解。",gpt-4-0314,Chinese,1103
+Message a un super ami qui vient de se séparer,gpt-4-0314,French,317
+"Hi, which llm is best now. do brutal compar",claude-3-5-haiku-20241022,English,271
+마도조사 1권 요약해줘,command-a-03-2025,Korean,1121
+Ecrie moi une invitation pour bénévole,gemini-2.0-flash-thinking-exp-01-21,French,949
+"Привет, помоги с написанием дипломной работы на тему ""Создание виртуальной лабораторной работы по электронной теории твёрдого тела""",gpt-3.5-turbo-0301,Russian,905
+"```DWORD __fastcall SpinLock::Lock(__int64 this, __int32 a2)
+{
+  unsigned __int32 v2; // esi
+  __int64 v3; // rdi
+  DWORD result; // eax
+  DWORD v5; // ebp
+  unsigned int v6; // ebx
+  unsigned __int32 v7; // edx
+  DWORD i; // ecx
+
+  v2 = a2;
+  v3 = this;
+  result = GetCurrentThreadId();
+  v5 = result;
+  _mm_lfence();
+  if ( *(_DWORD *)v3 == result )
+  {
+    _InterlockedIncrement((volatile signed __int32 *)(v3 + 4));
+  }
+  else
+  {
+    v6 = 0;
+    v7 = 0;
+    result = _InterlockedCompareExchange((volatile signed __int32 *)(v3 + 4), 1, 0);
+    if ( result )
+    {
+      while ( 1 )
+      {
+        ++v7;
+        _mm_pause();
+        result = _InterlockedCompareExchange((volatile signed __int32 *)(v3 + 4), 1, 0);
+        if ( !result )
+          break;
+        if ( v7 >= v2 )
+        {
+LABEL_6:
+          ++v6;
+          for ( i = 0; ; i = 1 )
+          {
+            Sleep(i);
+            result = _InterlockedCompareExchange((volatile signed __int32 *)(v3 + 4), 1, 0);
+            if ( !result )
+              break;
+            if ( v6 < 10000 )
+              goto LABEL_6;
+          }
+          break;
+        }
+      }
+      _mm_lfence();
+    }
+    *(_DWORD *)v3 = v5;
+    _mm_sfence();
+  }
+  return result;
+}```
+C++, is this code safe? Can two threads calling this function break the spinlock promise?",amazon.nova-pro-v1:0,English,879
+"Ты опытный разработчик в Unity, который тщательно проверяет код и знает геометрию и Unity. Я делаю игру в Unity. Пользователь перемещает мяч по полю. После нажатия кнопки, у шара появляется набор точек List<Vector3> waypoints. Шар перемещается между этими точками используя интерполяцию и заданное время в List<float> duration. Проблема, что шар не вращается между перекатами между точками. Необходимо посчитать вращения между точками в отдельный массив и использовать его для вращения в функции Update",llama-3.3-70b-instruct,Russian,760
+"In one of my Fortran scripts I see this line:
+```
+   call pbuf_get_field(pbuf, pbuf_get_index('LHFLX'), lhflx)
+```
+When I check the origin of pbuf_get_field, I see this:
+```
+  interface pbuf_get_field
+     ! TYPE int,double,real 
+     ! DIMS 1,2,3,4,5
+     module procedure get_pbuf1d_field_by_index_{DIMS}d_{TYPE}
+     ! TYPE int,double,real 
+     ! DIMS 1,2,3,4,5
+     module procedure get_pbuf2d_field_by_index_{DIMS}d_{TYPE}
+  end interface
+```
+
+Can you tell me how this works?",qwq-32b,English,1256
+is this AI free,gpt-4.1-2025-04-14,English,205
+How can the net amount of entropy of the universe be massively decreased?,o3-mini,English,487
+how far west is wolf rd in chicagoland,claude-opus-4-20250514,English,169
+假如你有20年的Android开发经验，你来应聘阿里巴巴的高级软件开发工程师，我会对你进行提问，以检验你的能力，我的第一个问题是，你在工作中遇到过最难的问题是什么，你怎么解决的？,gpt-3.5-turbo-0301,Chinese,305
+"Некий человек незавершает начатое, за что бы ни брался, сам непонимает почему, страдает от этого но поделать с собой ничего неможет. Есть ли для него шанс изменить эту ситуацию в более конструктивную сторону, и если есть то как?",gpt-4-0314,Russian,838

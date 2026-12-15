@@ -8,3 +8,4 @@ scikit-learn==1.10.0
 sentence-transformers==6.3.0
 matplotlib==3.11.2
 joblib==1.6.0
+streamlit==1.68.0
