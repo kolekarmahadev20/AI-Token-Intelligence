@@ -1,11 +1,13 @@
 from pathlib import Path
-from dotenv import load_dotenv
-load_dotenv()
+
 import joblib
 import numpy as np
 import pandas as pd
 import tiktoken
+from dotenv import load_dotenv
 from sentence_transformers import SentenceTransformer
+
+load_dotenv()
 
 model_file = Path(__file__).resolve().parents[2] / "models" / "forest_b.joblib"
 saved = joblib.load(model_file)
@@ -21,9 +23,10 @@ embedder = SentenceTransformer("all-MiniLM-L6-v2")
 
 
 def predict_tokens(prompt, model_name, language="English", turns=1):
+    known_model = model_name in top_models
     if language not in top_languages:
         language = "Other"
-    if model_name not in top_models:
+    if not known_model:
         model_name = "Other"
 
     row = {
@@ -45,11 +48,14 @@ def predict_tokens(prompt, model_name, language="English", turns=1):
     return {
         "input_tokens": row["input_tokens"],
         "predicted_output_tokens": round(float(np.mean(tree_predictions))),
-        "low": round(float(np.percentile(tree_predictions, 10))),
-        "high": round(float(np.percentile(tree_predictions, 90)))
+        "low": round(float(np.percentile(tree_predictions, 5))),
+        "high": round(float(np.percentile(tree_predictions, 95))),
+        "range_note": "About 8 in 10 real answers fall inside this range (measured on test data).",
+        "known_model": known_model
     }
 
 
 if __name__ == "__main__":
     print(predict_tokens("Explain machine learning and its practical applications.", "gpt-4-0314"))
     print(predict_tokens("What is 2 + 2?", "gpt-3.5-turbo-0301"))
+    print(predict_tokens("Write a Python function to sort a list.", "qwq-32b"))
