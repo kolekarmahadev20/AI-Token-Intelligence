@@ -36,11 +36,11 @@ row_one = st.columns(3)
 row_two = st.columns(3)
 
 pages = [
-    (row_one[0], "pages/1_Token_Prediction.py", ":material/psychology:", "Token Prediction", "Type a prompt and see the predicted answer length, the cost and money-saving tips.", "Best place to start"),
-    (row_one[1], "pages/3_Cost_Comparison.py", ":material/payments:", "Cost Comparison", "Compare what the same request costs on 34 AI models, from cheapest to most expensive.", "Pick a model"),
-    (row_one[2], "pages/5_Check_Your_Data.py", ":material/upload_file:", "Check Your Data", "Upload a CSV of prompts to predict all of them at once and test how accurate we are.", "Proof that it works"),
-    (row_two[0], "pages/2_Usage_Analytics.py", ":material/monitoring:", "Usage Analytics", "See how real AI usage and cost change over time and which model costs the most.", "Big picture"),
-    (row_two[1], "pages/4_Anomalies.py", ":material/warning:", "Anomalies", "Find hours with unusual usage, like sudden spikes or outages, and see why.", "Spot problems")
+    (row_one[0], "views/1_Token_Prediction.py", ":material/psychology:", "Token Prediction", "Type a prompt and see the predicted answer length, the cost and money-saving tips.", "Best place to start"),
+    (row_one[1], "views/3_Cost_Comparison.py", ":material/payments:", "Cost Comparison", "Compare what the same request costs on 34 AI models, from cheapest to most expensive.", "Pick a model"),
+    (row_one[2], "views/5_Check_Your_Data.py", ":material/upload_file:", "Check Your Data", "Upload a CSV of prompts to predict all of them at once and test how accurate we are.", "Proof that it works"),
+    (row_two[0], "views/2_Usage_Analytics.py", ":material/monitoring:", "Usage Analytics", "See how real AI usage and cost change over time and which model costs the most.", "Big picture"),
+    (row_two[1], "views/4_Anomalies.py", ":material/warning:", "Anomalies", "Find hours with unusual usage, like sudden spikes or outages, and see why.", "Spot problems")
 ]
 
 for column, path, icon, title, text, tag in pages:

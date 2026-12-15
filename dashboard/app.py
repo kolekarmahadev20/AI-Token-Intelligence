@@ -9,11 +9,11 @@ import streamlit as st
 st.set_page_config(page_title="AI Token Intelligence", page_icon=":material/token:", layout="wide")
 
 home = st.Page("home.py", title="Home", icon=":material/home:", default=True)
-prediction = st.Page("pages/1_Token_Prediction.py", title="Token Prediction", icon=":material/psychology:")
-comparison = st.Page("pages/3_Cost_Comparison.py", title="Cost Comparison", icon=":material/payments:")
-check = st.Page("pages/5_Check_Your_Data.py", title="Check Your Data", icon=":material/upload_file:")
-analytics = st.Page("pages/2_Usage_Analytics.py", title="Usage Analytics", icon=":material/monitoring:")
-anomalies = st.Page("pages/4_Anomalies.py", title="Anomalies", icon=":material/warning:")
+prediction = st.Page("views/1_Token_Prediction.py", title="Token Prediction", icon=":material/psychology:")
+comparison = st.Page("views/3_Cost_Comparison.py", title="Cost Comparison", icon=":material/payments:")
+check = st.Page("views/5_Check_Your_Data.py", title="Check Your Data", icon=":material/upload_file:")
+analytics = st.Page("views/2_Usage_Analytics.py", title="Usage Analytics", icon=":material/monitoring:")
+anomalies = st.Page("views/4_Anomalies.py", title="Anomalies", icon=":material/warning:")
 
 menu = st.navigation({
     "Start here": [home],
