@@ -7,8 +7,7 @@ load_dotenv()
 
 client = MongoClient(os.getenv("MONGO_URI"))
 
-db = client["AI-Token-Intelligence"]
-
+db = client[os.getenv("MONGO_DB")]
 print("\n========== MONGODB COLLECTIONS ==========")
 
 collections = db.list_collection_names()
