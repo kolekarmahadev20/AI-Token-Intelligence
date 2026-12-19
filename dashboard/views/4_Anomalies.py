@@ -1,4 +1,3 @@
-# Anomalies page: hours with unusual AI usage in the BurstGPT log and why they were flagged
 import os
 
 import altair as alt

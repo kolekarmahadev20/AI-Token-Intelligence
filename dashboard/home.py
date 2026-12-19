@@ -1,4 +1,3 @@
-# Home page: explains what the app does, what tokens are and where to start
 import streamlit as st
 
 st.title(":material/token: AI Token Intelligence Assistant")

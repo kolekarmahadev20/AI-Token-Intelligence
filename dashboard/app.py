@@ -1,4 +1,3 @@
-# Start of the app: sets up the page style and the sidebar menu, then shows the page the user picked
 import sys
 from pathlib import Path
 

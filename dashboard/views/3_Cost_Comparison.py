@@ -1,4 +1,3 @@
-# Cost comparison page: the cost of the same request on every priced model, cheapest first
 import streamlit as st
 
 from src.cost_engine.cost import compare_models, prices

@@ -1,4 +1,3 @@
-# Check your data page: upload a CSV of prompts to get predicted tokens and costs, and see how accurate the predictions are
 from pathlib import Path
 
 import altair as alt
