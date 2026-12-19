@@ -31,7 +31,7 @@ The app has a home page and five pages:
 | Dataset | Source | Records used |
 |---|---|---|
 | WildChat-1M | Hugging Face: allenai/WildChat-1M | 9,887 chats |
-| Chatbot Arena | Hugging Face (human preference battles) | 15,996 answers |
+| Chatbot Arena | Hugging Face: lmarena-ai/arena-human-preference-140k | 8,000 battles (15,996 answers) |
 | BurstGPT | GitHub: HPMLL/BurstGPT | 90,051 requests |
 
 All data is stored in MongoDB Atlas. Each dataset has a raw collection and a cleaned (processed) collection.
@@ -55,7 +55,7 @@ All data is stored in MongoDB Atlas. Each dataset has a raw collection and a cle
 | notebooks/wildchat_dataset/ | Loading and cleaning WildChat, training and testing the prediction model. |
 | notebooks/arena_dataset/ | Cleaning Chatbot Arena and matching models to prices. |
 | notebooks/burstgpt_dataset/ | Finding unusual usage hours in BurstGPT. |
-| src/database/ | Uploading, cleaning and reading the BurstGPT data in MongoDB. |
+| src/database/ | Loading and cleaning Arena (load_arena.py), and uploading, cleaning and reading BurstGPT, in MongoDB. |
 | src/models/ | Training the model (train_model.py) and making predictions (predict.py). |
 | src/cost_engine/ | Working out the cost of each request. |
 | src/recommendations/ | Tips to reduce cost. |
@@ -112,7 +112,7 @@ To stop the app, press Ctrl + C in the terminal.
 Run the notebooks in this order to load, clean and analyse the data:
 
 1. notebooks/wildchat_dataset/01_wildchat_load_and_process.ipynb
-2. notebooks/arena_dataset/02_arena_process.ipynb (reads the clean_token_member_2 collection in MongoDB)
+2. Arena: run `python src/database/load_arena.py` to load 8,000 battles from Hugging Face (lmarena-ai/arena-human-preference-140k) into raw_token_member_2, check and clean them, and save them to clean_token_member_2. Then run notebooks/arena_dataset/02_arena_process.ipynb. Add `--test` to try the script on 200 battles in separate test collections first.
 3. BurstGPT: download the CSV from GitHub, save it as data/raw/raw_Member_3.csv, then run `python src/database/upload_raw_dataset.py` and `python src/database/process_and_stored.py`
 4. notebooks/arena_dataset/03_pricing.ipynb
 5. notebooks/wildchat_dataset/02_token_prediction.ipynb to 04_evaluation.ipynb
