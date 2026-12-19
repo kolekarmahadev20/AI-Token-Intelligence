@@ -1,4 +1,3 @@
-# Usage analytics page: token usage and cost over time and by model
 import os
 
 import pandas as pd

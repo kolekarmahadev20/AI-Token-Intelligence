@@ -1,4 +1,3 @@
-# Token prediction page: predict the answer length, its cost and money-saving tips for a prompt
 import streamlit as st
 
 st.title(":material/psychology: Token Prediction")
